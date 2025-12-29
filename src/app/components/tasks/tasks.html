@@ -1,0 +1,20 @@
+@if (isAddingTask) {
+<app-new-task (closeModal)="onCloseAddTask()" [userId]="userId" />
+}
+<section id="tasks">
+  <header>
+    <h2>{{ name }}'s Tasks</h2>
+  </header>
+  <menu>
+    <button (click)="onStartAddTask()">Add Task</button>
+  </menu>
+  <ul>
+    @if(selectedUserTasks.length === 0) {
+    <li>No tasks found.</li>
+    } @else { @for (task of selectedUserTasks; track task.id) {
+    <li>
+      <app-task [task]="task" />
+    </li>
+    } }
+  </ul>
+</section>
