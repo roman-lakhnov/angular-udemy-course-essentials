@@ -1,6 +1,4 @@
-import { DatePipe } from '@angular/common';
 import { Component, inject, Input } from '@angular/core';
-import { Card } from '../../shared/card/card';
 import { TasksService } from '../../../services/tasks-service';
 
 export interface TaskType {
@@ -13,7 +11,7 @@ export interface TaskType {
 
 @Component({
   selector: 'app-task',
-  imports: [DatePipe, Card],
+  standalone: false,
   templateUrl: './task.html',
   styleUrl: './task.scss',
 })

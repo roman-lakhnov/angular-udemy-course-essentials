@@ -1,5 +1,4 @@
 import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
-import { FormsModule } from '@angular/forms';
 import { TasksService } from '../../../services/tasks-service';
 
 export interface NewTaskDataType {
@@ -10,7 +9,7 @@ export interface NewTaskDataType {
 
 @Component({
   selector: 'app-new-task',
-  imports: [FormsModule],
+  standalone: false,
   templateUrl: './new-task.html',
   styleUrl: './new-task.scss',
 })

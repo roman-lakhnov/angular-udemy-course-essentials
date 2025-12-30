@@ -1,12 +1,9 @@
 import { Component } from '@angular/core';
 import { DUMMY_USERS } from './ dummy-users';
-import { Header } from './components/header/header';
-import { User } from './components/user/user';
-import { Tasks } from './components/tasks/tasks';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, User, Tasks],
+  standalone: false,
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
